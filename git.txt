@@ -1,2 +1,7 @@
 hi i am developer 1 branch
+<<<<<<< Updated upstream
 hi i am master branch writing againg
+=======
+hi i am master branch writing again
+hi hihi
+>>>>>>> Stashed changes
